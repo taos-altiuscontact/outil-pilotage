@@ -6,6 +6,6 @@
    par les comptes et la liste des membres dans Supabase.
    ===================================================================== */
 window.PA_CONFIG = {
-  supabaseUrl: "https://VOTRE-PROJET.supabase.co",
-  supabaseCle: "VOTRE-CLE-PUBLIQUE"
+supabaseUrl: "https://ipclhamwqdkc….supabase.co",
+supabaseCle: "sb_publishable_NN2Xg6eiiTzaHttAK7_fhg_h5EIpb5u"
 };

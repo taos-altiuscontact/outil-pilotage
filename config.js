@@ -1,0 +1,11 @@
+/* =====================================================================
+   Pilotage Altius · configuration Supabase
+   Remplacez les deux valeurs entre guillemets par celles de votre projet :
+   Supabase > Project Settings > API (ou bouton « Connect » en haut).
+   Ces deux valeurs sont publiques par nature : la sécurité est assurée
+   par les comptes et la liste des membres dans Supabase.
+   ===================================================================== */
+window.PA_CONFIG = {
+  supabaseUrl: "https://VOTRE-PROJET.supabase.co",
+  supabaseCle: "VOTRE-CLE-PUBLIQUE"
+};
